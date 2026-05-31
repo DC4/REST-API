@@ -59,7 +59,7 @@ class UserModel(db.Model):
     def __repr__(self):
         return f"User(name = {self.name}, email = {self.name})"
 
-# We use reqparse to define some arguments when they are going to come in when we want to send data to our API - create new users we are going to need to validate that data, if its what we expect
+# reqparse is a built-in request parsing utility used in Flask extensions like Flask-RESTful, Flask-RESTX, and Flask-RESTPlus to validate, clean, and convert incoming HTTP request data. It functions similarly to Python's built-in argparse module, but extracts values directly from the web request body, headers, or query parameters instead of the command line
 user_args = reqparse.RequestParser()
 user_args.add_argument('name', type = 'str', required = True, help = "Name cannot be blank")
 user_args.add_argument('email', type = 'str', required = True, help = "Email cannot be blank")
