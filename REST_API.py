@@ -1,12 +1,6 @@
 #####################  api.py  ##################### 
 
 print("api.py")
-# Online Python compiler (interpreter) to run Python online.
-# Write Python 3 code in this online editor and run it.
-print("Start small. Ship something.")
-
-# REST API
-print('REST API - https://www.youtube.com/watch?v=z3YMz-Gocmw')
 
 # Creating a virtual environment in the file tray on the left
 py -m venv .venv
